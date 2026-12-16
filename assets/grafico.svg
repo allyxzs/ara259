@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img">
+<rect width="720" height="300" fill="#12041f"/>
+<text x="28" y="42" fill="#f5efff" font-family="sans-serif" font-size="22" font-weight="bold">ARA 259 · Membros por classe (demo)</text>
+<text x="28" y="91" fill="#f5efff" font-family="sans-serif" font-size="16">tanque</text>
+<rect x="180" y="72" width="190" height="26" rx="13" fill="#a855f7"/>
+<text x="380" y="91" fill="#f0abfc" font-family="sans-serif" font-size="16">3</text>
+<text x="28" y="143" fill="#f5efff" font-family="sans-serif" font-size="16">curandeiro</text>
+<rect x="180" y="124" width="190" height="26" rx="13" fill="#e879f9"/>
+<text x="380" y="143" fill="#f0abfc" font-family="sans-serif" font-size="16">3</text>
+<text x="28" y="195" fill="#f5efff" font-family="sans-serif" font-size="16">suporte</text>
+<rect x="180" y="176" width="126" height="26" rx="13" fill="#818cf8"/>
+<text x="316" y="195" fill="#f0abfc" font-family="sans-serif" font-size="16">2</text>
+<text x="28" y="247" fill="#f5efff" font-family="sans-serif" font-size="16">dano</text>
+<rect x="180" y="228" width="380" height="26" rx="13" fill="#f472b6"/>
+<text x="570" y="247" fill="#f0abfc" font-family="sans-serif" font-size="16">6</text>
+<text x="28" y="286" fill="#c4b5e0" font-family="sans-serif" font-size="15">Party da raid: 10 jogadores · 4 reservas</text>
+</svg>
