@@ -1,0 +1,129 @@
+{
+  "guilda": "Guilda Pixel & Café (fictícia)",
+  "membros": [
+    {
+      "nick": "Tankilda",
+      "classe": "tanque",
+      "nivel": 60,
+      "presencas": 10,
+      "total_eventos": 10
+    },
+    {
+      "nick": "Escudão",
+      "classe": "tanque",
+      "nivel": 58,
+      "presencas": 8,
+      "total_eventos": 10
+    },
+    {
+      "nick": "MuralhaJr",
+      "classe": "tanque",
+      "nivel": 55,
+      "presencas": 6,
+      "total_eventos": 10
+    },
+    {
+      "nick": "CuraTudo",
+      "classe": "curandeiro",
+      "nivel": 60,
+      "presencas": 9,
+      "total_eventos": 10
+    },
+    {
+      "nick": "BandAid",
+      "classe": "curandeiro",
+      "nivel": 57,
+      "presencas": 9,
+      "total_eventos": 10
+    },
+    {
+      "nick": "Poçãozinha",
+      "classe": "curandeiro",
+      "nivel": 54,
+      "presencas": 5,
+      "total_eventos": 10
+    },
+    {
+      "nick": "Buffinho",
+      "classe": "suporte",
+      "nivel": 59,
+      "presencas": 8,
+      "total_eventos": 10
+    },
+    {
+      "nick": "TotemZé",
+      "classe": "suporte",
+      "nivel": 52,
+      "presencas": 4,
+      "total_eventos": 10
+    },
+    {
+      "nick": "CritMestre",
+      "classe": "dano",
+      "nivel": 60,
+      "presencas": 10,
+      "total_eventos": 10
+    },
+    {
+      "nick": "FlechaCerta",
+      "classe": "dano",
+      "nivel": 59,
+      "presencas": 9,
+      "total_eventos": 10
+    },
+    {
+      "nick": "MagiaNegra",
+      "classe": "dano",
+      "nivel": 58,
+      "presencas": 8,
+      "total_eventos": 10
+    },
+    {
+      "nick": "AdagaVeloz",
+      "classe": "dano",
+      "nivel": 57,
+      "presencas": 8,
+      "total_eventos": 10
+    },
+    {
+      "nick": "TiroLongo",
+      "classe": "dano",
+      "nivel": 56,
+      "presencas": 7,
+      "total_eventos": 10
+    },
+    {
+      "nick": "NovatoLeo",
+      "classe": "dano",
+      "nivel": 48,
+      "presencas": 2,
+      "total_eventos": 10
+    }
+  ],
+  "eventos": [
+    {
+      "titulo": "Raid da Masmorra Roxa",
+      "tipo": "raid",
+      "data": "2026-12-18",
+      "hora": "20:00",
+      "minimo_nivel": 55,
+      "vagas": 10
+    },
+    {
+      "titulo": "Treino de iniciantes",
+      "tipo": "treino",
+      "data": "2026-12-17",
+      "hora": "19:30",
+      "minimo_nivel": 40,
+      "vagas": 10
+    },
+    {
+      "titulo": "Raid final da temporada",
+      "tipo": "raid",
+      "data": "2026-12-21",
+      "hora": "20:00",
+      "minimo_nivel": 58,
+      "vagas": 10
+    }
+  ]
+}
